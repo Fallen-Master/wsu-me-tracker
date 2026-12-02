@@ -70,8 +70,8 @@ const DATA = {
 
     // ---------- ENGINEERING CORE (3/48) ----------
     {id:"en101",  bucket:"engcore", status:"completed", applies:true, code:"EN 101", title:"Engineering Graphics 1", wsu:"IME 222 Engineering Graphics (2 cr) + IME 222L lab (1 cr)", credits:3, grade:"A", term:"Sp 2026"},
-    {id:"en102",  bucket:"engcore", status:"needed", applies:true, code:"EN 102", title:"Engineering Graphics 2", wsu:"Completes IME 222 + 222L", credits:3, prio:"med", verify:true,
-     notes:"3 credits at Butler — verified from Butler's official course outline. It is NOT on your Butler transcript, so you almost certainly still need it. WSU's portal reports the EN 101 / EN 102 pair as 4 credits transferred, which doesn't match either course cleanly — worth one question to an advisor."},
+    {id:"en102",  bucket:"engcore", status:"completed", applies:true, code:"EN 102", title:"Engineering Graphics 2", wsu:"Completes IME 222 + 222L", credits:3, grade:"—", term:"Fall 2026",
+     notes:"Just finished (Fall 2026). WSU reports the EN 101 / EN 102 pair as 4 credits transferred — worth one question to an advisor."},
     {id:"ae223",  bucket:"engcore", status:"needed", applies:true, code:"EN 260", title:"Statics", wsu:"AE 223 Statics (3 cr)", credits:3, prio:"high",
      notes:"Take it AT BUTLER — on the official WSU engineering transfer guide, and far cheaper than AE 223. Take with or after Physics 1."},
     {id:"phil385",bucket:"engcore", status:"needed", applies:true, code:"PL 292", title:"Engineering Ethics", wsu:"PHIL 385 Engineering Ethics (3 cr)", credits:3, prio:"med",
@@ -131,21 +131,20 @@ const DATA = {
      ================================================================== */
   planSeed: [
     {id:"fa26", name:"Fall 2026",   note:"Butler · right now",                  courses:["ma253"]},
-    {id:"sp27", name:"Spring 2027", note:"Butler · the big unlock",             courses:["ph251","phil385"]},
-    {id:"su27", name:"Summer 2027", note:"Butler · light",                      courses:["ma260"]},
-    {id:"fa27", name:"Fall 2027",   note:"Butler",                              courses:["ph252","ae223"]},
-    {id:"sp28", name:"Spring 2028", note:"Butler · last term · apply to WSU",   courses:["ch110","en102"]},
-    {id:"fa28", name:"Fall 2028",   note:"→ WSU · junior standing",             courses:["ae333","me250","me251"]},
-    {id:"sp29", name:"Spring 2029", note:"WSU",                                 courses:["ece282","me335"]},
-    {id:"fa29", name:"Fall 2029",   note:"WSU",                                 courses:["me398","me325"]},
-    {id:"sp30", name:"Spring 2030", note:"WSU",                                 courses:["me339","me521"]},
-    {id:"fa30", name:"Fall 2030",   note:"WSU",                                 courses:["me522","me439"]},
-    {id:"sp31", name:"Spring 2031", note:"WSU",                                 courses:["me533","me659"]},
-    {id:"fa31", name:"Fall 2031",   note:"WSU",                                 courses:["me475","me633"]},
-    {id:"sp32", name:"Spring 2032", note:"WSU · electives begin",               courses:["te_th1","te_mdes"]},
-    {id:"su32", name:"Summer 2032", note:"WSU · light",                         courses:["te_open"]},
-    {id:"fa32", name:"Fall 2032",   note:"WSU",                                 courses:["te_th2","te_mfg"]},
-    {id:"sp33", name:"Spring 2033", note:"WSU · capstone 🎓",                   courses:["te_energy","me662"]},
+    {id:"sp27", name:"Spring 2027", note:"Butler · light ramp",                 courses:["ma260","phil385"]},
+    {id:"su27", name:"Summer 2027", note:"Butler · one class",                  courses:["ch110"]},
+    {id:"fa27", name:"Fall 2027",   note:"💍 Wedding · light (1 class)",         courses:["ph251"]},
+    {id:"sp28", name:"Spring 2028", note:"Butler · last term · apply to WSU",   courses:["ph252","ae223"]},
+    {id:"su28", name:"Summer 2028", note:"one class",                           courses:["me325"]},
+    {id:"fa28", name:"Fall 2028",   note:"→ WSU · junior standing",             courses:["ae333","me335","me250"]},
+    {id:"sp29", name:"Spring 2029", note:"WSU",                                 courses:["me251","ece282","me398"]},
+    {id:"su29", name:"Summer 2029", note:"one class",                           courses:["me339"]},
+    {id:"fa29", name:"Fall 2029",   note:"WSU",                                 courses:["me521","me439","me533"]},
+    {id:"sp30", name:"Spring 2030", note:"WSU",                                 courses:["me522","me659","me475"]},
+    {id:"su30", name:"Summer 2030", note:"one class",                           courses:["te_open"]},
+    {id:"fa30", name:"Fall 2030",   note:"WSU · electives",                     courses:["me633","te_th1","te_th2"]},
+    {id:"sp31", name:"Spring 2031", note:"WSU · electives",                     courses:["te_mdes","te_mfg","te_energy"]},
+    {id:"fa31", name:"Fall 2031",   note:"WSU · capstone 🎓",                    courses:["me662"]},
   ],
 
   /* ---- SEMESTER CHECKLIST ---- */
@@ -159,20 +158,21 @@ const DATA = {
       {id:"ck_butler", text:"Meet Butler advisor — confirm EN 260 Statics and PL 292 Ethics are offered when you need them", tag:"school"},
       {id:"ck_fafsa2728", text:"October: renew FAFSA for 2027–28 (opens Oct 1)", tag:"aid"},
       {id:"ck_wsusch_open", text:"Nov 1: WSU Engineering scholarship application opens — start it (90+ funds)", tag:"aid"},
-      {id:"ck_reg_sp27", text:"Register for Spring 2027 — PH 251 Physics 1 is the priority", tag:"school"},
+      {id:"ck_reg_sp27", text:"Register for Spring 2027 — MA 260 Diff Eq + PL 292 Ethics (lighter ramp term)", tag:"school"},
     ]},
-    {term:"Spring 2027", note:"Physics 1 + Ethics", items:[
+    {term:"Spring 2027", note:"Diff Eq + Ethics · light", items:[
       {id:"ck_wsusch_due", text:"Mar 1: submit WSU Engineering scholarship application (deadline)", tag:"deadline"},
       {id:"ck_ksgrant2728", text:"Before Apr 1: apply for 2027–28 KS Comprehensive Grant (first-come, first-served)", tag:"deadline"},
       {id:"ck_reg_su27", text:"Register for Summer & Fall 2027", tag:"school"},
     ]},
-    {term:"Summer 2027", note:"Light load", items:[
-      {id:"ck_take_su27", text:"Take MA 260 Differential Equations", tag:"school"},
+    {term:"Summer 2027", note:"One class", items:[
+      {id:"ck_take_su27", text:"Take CH 110 Chemistry (single summer class)", tag:"school"},
     ]},
-    {term:"Fall 2027", note:"Physics 2 + Statics", items:[
+    {term:"Fall 2027 · 💍 Wedding", note:"Light — Physics 1 only", items:[
+      {id:"ck_wedding", text:"Get married 🎉 — keep the school load light this term (1 class: PH 251 Physics 1)", tag:"school"},
       {id:"ck_fafsa2829", text:"October: renew FAFSA for 2028–29", tag:"aid"},
       {id:"ck_wsusch_27", text:"Nov 1: WSU Engineering scholarships open again — apply", tag:"aid"},
-      {id:"ck_reg_sp28", text:"Register for Spring 2028", tag:"school"},
+      {id:"ck_reg_sp28", text:"Register for Spring 2028 (PH 252 Physics 2 + EN 260 Statics — last Butler term)", tag:"school"},
     ]},
     {term:"Spring 2028", note:"Last Butler term + transfer application", items:[
       {id:"ck_wsusch_28", text:"Mar 1: WSU Engineering scholarship deadline", tag:"deadline"},
